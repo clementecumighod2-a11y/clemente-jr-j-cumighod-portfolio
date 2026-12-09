@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CLEMENTE JR. J. CUMIGHOD | Student Portfolio</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--text:#f4f7ff;--muted:#aab6ce;--accent:#65d6c4;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at top right,#1a2a4a 0,var(--bg) 42%);color:var(--text);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.container{width:min(1080px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{min-height:70px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.logo{font-weight:800}.logo span,h1 span{color:var(--accent)}
+.navlinks{display:flex;gap:18px;flex-wrap:wrap}.navlinks a{color:var(--muted);font-size:.9rem}
+.hero{min-height:560px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:45px;padding:75px 0}
+.eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.08;margin:16px 0}
+.intro{color:var(--muted);max-width:620px;font-size:1.08rem}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:700;border:1px solid var(--accent)}
+.primary{background:var(--accent);color:#08131b}.secondary{color:var(--text)}
+.profile-card,.card{background:rgba(18,26,46,.9);border:1px solid var(--line);border-radius:18px;padding:25px}
+.profile-card{text-align:center;box-shadow:0 25px 70px rgba(0,0,0,.25)}
+.avatar{width:185px;height:185px;margin:0 auto 20px;border-radius:50%;border:4px solid var(--accent);background:#263653;overflow:hidden;}
+.profile-card p,.card p,.section-lead{color:var(--muted)}
+section{padding:68px 0}.section-title{font-size:2rem;margin-bottom:12px}.section-lead{max-width:680px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card h3{margin-bottom:9px;color:var(--accent)}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.tag{border:1px solid rgba(101,214,196,.35);background:rgba(101,214,196,.08);color:#c5fff4;padding:9px 13px;border-radius:30px}
+.timeline{border-left:2px solid var(--accent);padding-left:22px}
+.contact-box{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);text-align:center;font-size:.9rem}
+@media(max-width:720px){nav{padding:16px 0;align-items:flex-start;flex-direction:column}.navlinks{gap:12px}.hero{grid-template-columns:1fr;padding:55px 0}.profile-card{max-width:360px}.grid{grid-template-columns:1fr}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<header><nav class="container">
+<a class="logo" href="#home">MY<span>PORTFOLIO</span></a>
+<div class="navlinks"><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main><div class="container">
+<section class="hero" id="home">
+<div><p class="eyebrow">First-Year BSIT Student</p>
+<h1>Hello, I'm <span>CLEMENTE JR. J. CUMIGHOD</span>.</h1>
+<p class="intro">I am an aspiring IT professional who is eager to learn, improve my skills, and explore the world of technology. Welcome to my student portfolio!</p>
+<div class="actions"><a class="btn primary" href="#projects">View My Work</a><a class="btn secondary" href="#contact">Contact Me</a></div></div>
+<aside class="profile-card"><div class="avatar"><img src="profile.jpg" alt="Clemente Jr. J. Cumighod profile photo" style="width:100%;height:100%;object-fit:cover;object-position:center 28%;"></div><h2>CLEMENTE JR. J. CUMIGHOD</h2><p>BS Information Technology</p><p>1st Year Student</p></aside>
+</section>
+<section id="about"><h2 class="section-title">About Me</h2><p class="section-lead">A little introduction about who I am as a student and a future IT professional.</p>
+<div class="card"><p>I am currently a first-year Bachelor of Science in Information Technology (BSIT) student at Cebu Technological University – Consolacion Campus. I am building my knowledge in computer technology, programming, and problem-solving. I enjoy learning new things, working with others, and taking on challenges that help me grow.</p></div></section>
+<section id="education"><h2 class="section-title">Education</h2><p class="section-lead">My academic background.</p><div class="grid">
+<article class="card"><h3>College</h3><p><strong>Cebu Technological University – Consolacion Campus</strong></p><p>Bachelor of Science in Information Technology</p><p>First Year</p></article>
+<article class="card"><h3>Senior High School</h3><p><strong>Canduman National High School</strong></p><p>Humanities and Social Sciences (HUMSS) Strand</p><p>Graduate</p></article>
+</div></section>
+<section id="skills"><h2 class="section-title">My Skills</h2><p class="section-lead">Skills I have developed and continue to improve.</p><div class="skills">
+<span class="tag">Communication</span><span class="tag">Teamwork</span><span class="tag">Willingness to Learn</span><span class="tag">Basic Computer Skills</span><span class="tag">Problem-Solving</span><span class="tag">Time Management</span><span class="tag">Basic Programming</span>
+</div></section>
+<section id="experience"><h2 class="section-title">Experience</h2><p class="section-lead">Practical experience that helped me develop responsibility and teamwork.</p><div class="timeline">
+<article class="card"><h3>Parcel Sorting Assistant — J&amp;T Express</h3><p>I gained work experience assisting with parcel sorting. My tasks included organizing parcels according to their correct destination areas. This experience helped me practice accuracy, responsibility, and working efficiently with a team.</p><p><em>Duration: Approximately 3 months</em></p></article>
+</div></section>
+<section id="projects"><h2 class="section-title">Projects &amp; Activities</h2><p class="section-lead">A place to showcase school activities, programming exercises, and projects as I continue learning.</p><div class="grid">
+<article class="card"><h3>Programming Activities</h3><p>Beginner programming exercises and problem-solving activities completed during my BSIT studies.</p></article>
+<article class="card"><h3>School Projects</h3><p>Academic presentations, group tasks, and other school projects that helped me build communication and collaboration skills.</p></article>
+</div><p style="color:var(--muted);margin-top:14px;font-size:.9rem">Tip: Replace these sample descriptions with your actual project titles, screenshots, and links.</p></section>
+<section id="contact"><div class="card contact-box"><div><h2 class="section-title">Let's Connect</h2><p class="section-lead" style="margin-bottom:0">Thank you for visiting my portfolio. Feel free to contact me for school projects or opportunities to learn and grow.</p></div>
+<div><p><strong>Email:</strong> <a href="mailto:clementecumighod2@gmail.com">clementecumighod2@gmail.com</a></p><p><strong>Phone:</strong> <a href="tel:09567189882">09567189882</a></p></div></div></section>
+</div></main>
+<footer><div class="container">© <span id="year"></span> CLEMENTE JR. J. CUMIGHOD · Student Portfolio</div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
